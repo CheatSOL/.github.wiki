@@ -1,8 +1,6 @@
-# Front-end
 
-# Back-end
-## TASK 4: word2Vec 학습 시키기(검색어 - 기업 연관도 API)
-### Request
+# 검색어 - 기업 연관도 API
+## Request
 
 **Endpoint:** `/api/company`
 
@@ -53,8 +51,8 @@ api/company?word=불닭
 }
 ```
 
-### Postman
+## Postman
 ![image](https://github.com/CheatSOL/CheatSOL-BE/assets/83682424/384214ff-265f-4684-9d63-44ffe246156c)
 
-### Issue
+## Issue
 - 속도가 최소 3초에서 최대 6초까지 걸려서, 최적화 혹은 캐싱이 필요해 보임.
