@@ -1,5 +1,6 @@
 
 # 검색어 - 기업 연관도 API
+- 상장된 전체 기업을 검색어와의 연관도 순으로 정렬하여 반환
 ## Request
 
 **Endpoint:** `/api/company`
@@ -56,3 +57,11 @@ api/company?word=불닭
 
 ## Issue
 - 속도가 최소 3초에서 최대 6초까지 걸려서, 최적화 혹은 캐싱이 필요해 보임.
+
+
+# 종목 뉴스 크롤링 API
+- 약 2700여개의 회사의 네이버 종목 뉴스 100개를 크롤링하여 데이터베이스에 저장함.
+## Request & Response & Postman
+![image](https://github.com/CheatSOL/CheatSOL-BE/assets/135303833/7f65eb65-7f42-4c95-8294-28e9e3dc279f)
+
+## Issue
