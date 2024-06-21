@@ -1,1 +1,4 @@
-Welcome to the .github wiki!
+- [컨벤션](https://github.com/CheatSOL/.github/wiki/%F0%9F%8E%A8-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [디렉토리 구조](https://github.com/CheatSOL/.github/wiki/%F0%9F%93%81-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
+- [그라운드 룰](https://github.com/CheatSOL/.github/wiki/%F0%9F%95%B3%EF%B8%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [프로젝트 플래닝](https://github.com/CheatSOL/.github/wiki/%F0%9F%97%92%EF%B8%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%8C%EB%9E%98%EB%8B%9D)
