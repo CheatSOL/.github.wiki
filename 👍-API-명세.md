@@ -1,3 +1,8 @@
+# API 명세서 Notion 링크
+- 해당 문서는 PR에서 구체적으로 설명한 API들을 정리한 문서이다.
+- 해당 문서에 없는 API들은 Notion 링크를 통해 확인할 수 있다.<br>
+
+[노션 링크](https://abounding-lasagna-fc5.notion.site/api-6c5910ea3abe47189673256bb8bf05b1?pvs=4)
 
 # 검색어 - 기업 연관도 API
 - 상장된 전체 기업을 검색어와의 연관도 순으로 정렬하여 반환
