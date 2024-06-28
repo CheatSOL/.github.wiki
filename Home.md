@@ -58,8 +58,6 @@
 
 <br/>
 
----
-
 # 참조
 ### 📝  [회의록](https://www.notion.so/9aae7bcfe8b84bc69ce1bf64fa44662e?v=40546d632c2443cfb54f47cc3c095911&pvs=4)
 ### 💻 [시스템 아키텍처 / ERD / 기술스택](https://github.com/CheatSOL/.github/wiki/%E2%98%81%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EB%B0%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
